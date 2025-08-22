@@ -1,0 +1,13 @@
+{
+  "project_name": "クリエーターマッチングシステム",
+  "tech_stack": {
+    "frontend": "React/Next.js",
+    "backend": "Node.js/Express",
+    "database": "PostgreSQL",
+    "cache": "Redis"
+  },
+  "conventions": {
+    "naming": "camelCase for JS, snake_case for DB",
+    "git_branch": "feature/*, bugfix/*, hotfix/*"
+  }
+}
